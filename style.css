@@ -1,0 +1,49 @@
+.d1{
+    width:240px;
+    height:350px;
+    box-shadow:1px 1px 8px 2px;
+    border-radius:5px;
+    background-color: rgb(246, 111, 134);
+    padding:20px;
+    position: relative;
+}
+.i1{
+    display:block;
+    width:220px;
+    height:22px;
+    margin-top:20px;
+    margin-left:10px;
+}
+button{
+    width:40px;
+    height:40px;
+    border-radius: 40px;
+    background-color: black;
+    color:hotpink;
+    cursor: pointer;
+    margin-right:20px;
+    margin-bottom: 10px;
+}
+button:hover{
+    box-shadow:1px 1px 5px 1px black;
+}
+.d2{
+    position:absolute;
+    width:200px;
+    height:250px;
+    top:70px;
+    left:36px;
+    padding: 20px;
+}
+body{
+    /* background-image: url("/project4/background.jpg"); */
+    display:flex;
+    flex-direction:row;
+    height:100vh;
+    justify-content:center;
+    align-items: center;
+    background-color: bisque;
+    background-size: cover;
+     background-repeat: no-repeat;
+     background-position: center;
+}

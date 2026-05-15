@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        
+        <div class="d1">
+            <input class="i1" type="text">
+            <div class="d2">
+                <button class="b1" onclick="
+                    result+='1';
+                    if(count==0){
+                        n1=1;
+                        count=1;
+                    }
+                    else{
+                        n2=1;
+                        count=0;
+                    }
+                    display();
+                    " title="1">1</button>
+                <button class="b2" onclick="
+                    result+='2';
+                     display();
+                     if(count==0){
+                        n1=2;
+                        count=1;
+                    }
+                    else{
+                        n2=2;
+                        count=0;
+                    }
+                ">2</button>
+                <button class="b3" onclick="
+                    result+='3';
+                     display();
+                     if(count==0){
+                        n1=3;
+                        count=1;
+                    }
+                    else{
+                        n2=3;
+                        count=0;
+                    }
+                ">3</button>
+                <button class="b4" onclick="
+                    result+='4';
+                     display();
+                     if(count==0){
+                        n1=4;
+                        count=1;
+                    }
+                    else{
+                        n2=4;
+                        count=0;
+                    }
+                ">4</button>
+                <button class="b5" onclick="
+                    result+='5';
+                     display();
+                     if(count==0){
+                        n1=5;
+                        count=1;
+                    }
+                    else{
+                        n2=5;
+                        count=0;
+                    }
+                ">5</button>
+                <button class="b6" onclick="
+                    result+='6';
+                     display();
+                     if(count==0){
+                        n1=6;
+                        count=1;
+                    }
+                    else{
+                        n2=6;
+                        count=0;
+                    }
+                ">6</button>
+                <button class="b7" onclick="
+                    result+='7';
+                     display();
+                     if(count==0){
+                        n1=7;
+                        count=1;
+                    }
+                    else{
+                        n2=7;
+                        count=0;
+                    }
+                ">7</button>
+                <button class="b8" onclick="
+                    result+='8'
+                    display();
+                    if(count==0){
+                        n1=8;
+                        count=1;
+                    }
+                    else{
+                        n2=8;
+                        count=0;
+                    }
+                ">8</button>
+                <button class="b9" onclick="
+                    result+='9'
+                    display();
+                    if(count==0){
+                        n1=9;
+                        count=1;
+                    }
+                    else{
+                        n2=9;
+                        count=0;
+                    }
+                ">9</button>
+                <button class="b10" onclick="
+                    calculate(n1,n2,op);
+                ">=</button>
+                <button class="b11" onclick="
+                    result+='+';
+                    display();
+                    op='+'
+                ">+</button>
+                <button class="b12" onclick="
+                    result+='-';
+                    display();
+                    op='-'
+                ">-</button>
+                <button class="b13" onclick="
+                    result+='*';
+                    display();
+                    op='X'
+                ">X</button>
+                <button class="b14" onclick="
+                    result+='/';
+                    display();
+                    op='/'
+                ">/</button>
+                <button class="b15" onclick="
+                    result='';
+                    display();
+                ">R</button>
+            </div>
+            
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
